@@ -1,0 +1,11 @@
+name: الروبوت المساعد الأول
+on: [push]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: فحص الملفات
+        uses: actions/checkout@v4
+      - name: طباعة رسالة نجاح
+        run: echo "تم فحص المشروع بنجاح بعد التحديث الجديد! 🎉"
